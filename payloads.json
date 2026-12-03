@@ -1,5 +1,6 @@
 {
   "name": "My PS5 Payloads",
+  "icons_url": "icons.json",
   "payloads": [
     {
       "id": "ps5-discord-ng",
@@ -13,7 +14,8 @@
       "checksum": "b9c80539b8b54a7e198e717cc0720044cee460aff75aa9579d1d09d8adf4f6f2",
       "author": "geodox",
       "details_url": "https://raw.githubusercontent.com/geodox/ps5-discord-ng/main/README.md",
-      "source": "https://github.com/geodox/ps5-discord-ng"
+      "source": "https://github.com/geodox/ps5-discord-ng",
+      "icon_key": "geodox/ps5-discord-ng"
     },
     {
       "id": "ps5-wh-widgets",
@@ -27,7 +29,8 @@
       "checksum": "33f73d8602c0b31549599eb5ce8c1c5302d5e9e35e878d968cccd98fbdde58e4",
       "author": "geodox",
       "details_url": "https://raw.githubusercontent.com/geodox/ps5-wh-widgets/main/README.md",
-      "source": "https://github.com/geodox/ps5-wh-widgets"
+      "source": "https://github.com/geodox/ps5-wh-widgets",
+      "icon_key": "geodox/ps5-wh-widgets"
     },
     {
       "id": "kstuff-ng",
@@ -41,7 +44,8 @@
       "checksum": "8c98e80dd2d8f36aadec31cfffc6cd11ca461e8fe5d12c14c4fc8d352d881b3c",
       "author": "EchoStretch",
       "details_url": "https://raw.githubusercontent.com/EchoStretch/kstuff-ng/main/README.md",
-      "source": "https://github.com/EchoStretch/kstuff-ng"
+      "source": "https://github.com/EchoStretch/kstuff-ng",
+      "icon_key": "echostretch/kstuff-ng"
     },
     {
       "id": "pbs-payload",
@@ -55,7 +59,8 @@
       "checksum": "3986700ed0f2f93c126f06966ba0c128b685026a0ca58cc7018484d73ded8bbd",
       "author": "seregonwar",
       "details_url": "https://raw.githubusercontent.com/seregonwar/PBS-Payload/master/README.md",
-      "source": "https://github.com/seregonwar/PBS-Payload"
+      "source": "https://github.com/seregonwar/PBS-Payload",
+      "icon_key": "seregonwar/pbs-payload"
     },
     {
       "id": "gk-lzp-lsfg",
@@ -69,7 +74,8 @@
       "checksum": "120216496cd522a3ef3965b316d928237287183c036c2a51c3cf90a2770482c5",
       "author": "gangouskhan",
       "details_url": "https://raw.githubusercontent.com/gangouskhan/gk-lzp-lsfg/main/README.md",
-      "source": "https://github.com/gangouskhan/gk-lzp-lsfg"
+      "source": "https://github.com/gangouskhan/gk-lzp-lsfg",
+      "icon_key": "gangouskhan/gk-lzp-lsfg"
     },
     {
       "id": "lpz-framegen",
@@ -83,7 +89,8 @@
       "checksum": "7d9d2e454d90d6eb76488b67c1369942edaff8e829d6737ef3fbf8db7bb74ae5",
       "author": "Lilpez",
       "details_url": "https://raw.githubusercontent.com/Lilpez/LPZ-Framegen/main/README.md",
-      "source": "https://github.com/Lilpez/LPZ-Framegen"
+      "source": "https://github.com/Lilpez/LPZ-Framegen",
+      "icon_key": "lilpez/lpz-framegen"
     },
     {
       "id": "ps5-mvfg",
@@ -97,7 +104,8 @@
       "checksum": "31599d196855e5ce5c8e1bf7ca1edb0b0296d5866d39f899d6e909d1985339d4",
       "author": "Swordpdf",
       "details_url": "https://raw.githubusercontent.com/Swordpdf/ps5-mvfg/main/README.md",
-      "source": "https://github.com/Swordpdf/ps5-mvfg"
+      "source": "https://github.com/Swordpdf/ps5-mvfg",
+      "icon_key": "swordpdf/ps5-mvfg"
     }
   ]
 }

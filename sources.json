@@ -1,9 +1,10 @@
 [
-  {"repo": "geodox/ps5-discord-ng", "category": "Social"},
-  {"repo": "geodox/ps5-wh-widgets", "category": "Utilities"},
-  {"repo": "EchoStretch/kstuff-ng", "category": "Core"},
-  {"repo": "seregonwar/PBS-Payload", "category": "Streaming", "asset": "-ps5\\.elf$"},
-  {"repo": "gangouskhan/gk-lzp-lsfg", "category": "Frame Generation"},
-  {"repo": "Lilpez/LPZ-Framegen", "category": "Frame Generation"},
-  {"repo": "Swordpdf/ps5-mvfg", "category": "Frame Generation", "asset": "^auto-baseps5\\.elf$"}
+  {"repo": "geodox/ps5-discord-ng", "category": "Social", "label": "DC"},
+  {"repo": "geodox/ps5-wh-widgets", "category": "Utilities", "label": "WH"},
+  {"repo": "EchoStretch/kstuff-ng", "category": "Core", "label": "KS"},
+  {"repo": "seregonwar/PBS-Payload", "category": "Streaming", "asset": "-ps5\\.elf$",
+   "icon": "https://raw.githubusercontent.com/seregonwar/PBS-Payload/HEAD/payload/web/logo.png"},
+  {"repo": "gangouskhan/gk-lzp-lsfg", "category": "Frame Generation", "label": "LSFG"},
+  {"repo": "Lilpez/LPZ-Framegen", "category": "Frame Generation", "label": "LPZ"},
+  {"repo": "Swordpdf/ps5-mvfg", "category": "Frame Generation", "label": "MVFG", "asset": "^auto-baseps5\\.elf$"}
 ]

@@ -1,10 +1,17 @@
+import base64
+import hashlib
+import html
+import io
 import json
 import os
 import re
 import sys
 import urllib.request
 
+from PIL import Image, ImageOps
+
 API = "https://api.github.com"
+MAX_ICON_CHARS = 12_288
 
 
 def gh(path):
@@ -13,6 +20,44 @@ def gh(path):
         req.add_header("Authorization", f"Bearer {token}")
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.load(r)
+
+
+def data_uri(mime, data):
+    return f"data:{mime};base64,{base64.b64encode(data).decode()}"
+
+
+def icon(url):
+    with urllib.request.urlopen(url, timeout=30) as r:
+        data, mime = r.read(), r.headers.get_content_type()
+    if mime == "image/svg+xml":
+        candidates = [data_uri(mime, data)]
+    else:
+        img = ImageOps.pad(Image.open(io.BytesIO(data)).convert("RGBA"), (128, 128), Image.LANCZOS, color=(0, 0, 0, 0))
+        buf = io.BytesIO()
+        img.save(buf, "PNG", optimize=True)
+        candidates = [data_uri("image/png", buf.getvalue())]
+        flat = Image.new("RGB", img.size, (24, 24, 24))
+        flat.paste(img, mask=img)
+        for quality in (85, 70, 55, 40):
+            buf = io.BytesIO()
+            flat.save(buf, "JPEG", quality=quality, optimize=True)
+            candidates.append(data_uri("image/jpeg", buf.getvalue()))
+    for uri in candidates:
+        if len(uri) <= MAX_ICON_CHARS:
+            return uri
+    raise ValueError(f"icon too large: {url}")
+
+
+def badge(label, seed):
+    hue = int(hashlib.sha256(seed.encode()).hexdigest(), 16) % 360
+    font_size = {1: 64, 2: 56, 3: 44}.get(len(label), 34)
+    svg = (
+        "<svg xmlns='http://www.w3.org/2000/svg' width='128' height='128'>"
+        f"<rect width='128' height='128' rx='24' fill='hsl({hue},55%,40%)'/>"
+        f"<text x='64' y='64' dy='.35em' font-family='Arial,sans-serif' font-size='{font_size}'"
+        f" font-weight='bold' fill='#fff' text-anchor='middle'>{html.escape(label)}</text></svg>"
+    )
+    return data_uri("image/svg+xml", svg.encode())
 
 
 def entries(src):
@@ -45,30 +90,50 @@ def entries(src):
                 "author": meta["owner"]["login"],
                 "details_url": f"https://raw.githubusercontent.com/{repo}/{meta['default_branch']}/README.md",
                 "source": meta["html_url"],
+                "icon_key": src["repo"].lower(),
             }
         return
     print(f"warning: no matching asset in recent releases of {repo}", file=sys.stderr)
 
 
+def load(path):
+    try:
+        with open(path) as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
+def save(path, obj):
+    with open(path, "w") as f:
+        json.dump(obj, f, indent=2)
+        f.write("\n")
+
+
 def main():
     with open("sources.json") as f:
         sources = json.load(f)
-    try:
-        with open("payloads.json") as f:
-            previous = json.load(f)["payloads"]
-    except (OSError, ValueError, KeyError):
-        previous = []
-    payloads = []
+    previous = load("payloads.json").get("payloads", [])
+    previous_icons = load("icons.json").get("icons", {})
+    payloads, icons = [], {}
     for src in sources:
+        key = src["repo"].lower()
         try:
             payloads.extend(entries(src))
         except Exception as e:
             print(f"warning: {src['repo']}: {e}; keeping previous entries", file=sys.stderr)
-            url = f"https://github.com/{src['repo']}".lower()
+            url = f"https://github.com/{key}"
             payloads.extend(p for p in previous if p.get("source", "").lower() == url)
-    with open("payloads.json", "w") as f:
-        json.dump({"name": os.environ.get("CATALOG_NAME", "My PS5 Payloads"), "payloads": payloads}, f, indent=2)
-        f.write("\n")
+        try:
+            label = src.get("label") or src["repo"].split("/")[1][:4].upper()
+            icons[key] = icon(src["icon"]) if "icon" in src else badge(label, key)
+        except Exception as e:
+            print(f"warning: {src['repo']} icon: {e}", file=sys.stderr)
+            if key in previous_icons:
+                icons[key] = previous_icons[key]
+    name = os.environ.get("CATALOG_NAME", "My PS5 Payloads")
+    save("payloads.json", {"name": name, "icons_url": "icons.json", "payloads": payloads})
+    save("icons.json", {"icons": icons})
     print(f"{len(payloads)} payloads")
 
 
