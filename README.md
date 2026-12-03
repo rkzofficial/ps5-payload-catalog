@@ -14,7 +14,17 @@ Icons are cached on the console for about a week. Use **Settings → Repository 
 
 ## Included payloads
 
-See [`sources.json`](sources.json) for the list, and [`payloads.json`](payloads.json) for the current versions.
+<!-- payloads:start -->
+| Payload | Version | Category | Description |
+| :--- | :--- | :--- | :--- |
+| [ps5-discord-ng](https://github.com/geodox/ps5-discord-ng) | `26.12.2c-beta` | Social | Native Discord enabler for Jailbroken PS5s |
+| [ps5-wh-widgets](https://github.com/geodox/ps5-wh-widgets) | `26.11.28beta` | Utilities | Custom Welcome Hub Widget support for PS5 |
+| [kstuff-ng](https://github.com/EchoStretch/kstuff-ng) | `v1.02` | Core | Kernel patches that let a jailbroken PS5 run fake-signed apps and games (FSELF/FPKG). |
+| [PBS-Payload](https://github.com/seregonwar/PBS-Payload) | `v0.4.0-beta.11` | Streaming | Playstation Broadcast Stream payload and browser viewer |
+| [gk-lzp-lsfg](https://github.com/gangouskhan/gk-lzp-lsfg) | `v0.8` | Frame Generation | GTA VI 2× LSFG frame generation for jailbroken base PS5. No-Guard, 50% render scale, SDR/10-bit display selection, 4K/120 Hz VRR; build a private pack from your own Lossless.dll. |
+| [LPZ-Framegen](https://github.com/Lilpez/LPZ-Framegen) | `v1.3.1` | Frame Generation | Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard |
+| [ps5-mvfg](https://github.com/Swordpdf/ps5-mvfg) | `v0.8` | Frame Generation | Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research) |
+<!-- payloads:end -->
 
 ## Adding a payload
 

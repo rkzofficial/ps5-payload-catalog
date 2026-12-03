@@ -125,6 +125,27 @@ def save(path, obj):
         f.write("\n")
 
 
+def update_readme(payloads):
+    def cell(text):
+        return text.replace("|", "\\|").replace("\n", " ")
+
+    rows = ["| Payload | Version | Category | Description |", "| :--- | :--- | :--- | :--- |"]
+    for p in payloads:
+        name, desc = cell(p["name"]), cell(p["description"])
+        rows.append(f"| [{name}]({p['source']}) | `{p['version']}` | {p['category']} | {desc} |")
+    table = "\n".join(rows)
+    with open("README.md") as f:
+        readme = f.read()
+    readme = re.sub(
+        r"(<!-- payloads:start -->\n).*?(<!-- payloads:end -->)",
+        lambda m: f"{m[1]}{table}\n{m[2]}",
+        readme,
+        flags=re.DOTALL,
+    )
+    with open("README.md", "w") as f:
+        f.write(readme)
+
+
 def main():
     with open("sources.json") as f:
         sources = json.load(f)
@@ -149,6 +170,7 @@ def main():
     name = os.environ.get("CATALOG_NAME", "My PS5 Payloads")
     save("payloads.json", {"name": name, "icons_url": "icons.json", "payloads": payloads})
     save("icons.json", {"icons": icons})
+    update_readme(payloads)
     print(f"{len(payloads)} payloads")
 
 
