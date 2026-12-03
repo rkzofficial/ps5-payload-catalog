@@ -1,5 +1,5 @@
 [
-  {"repo": "geodox/ps5-discord-ng", "category": "Social", "label": "DC"},
+  {"repo": "geodox/ps5-discord-ng", "category": "Social", "icon": "icons/discord.svg"},
   {"repo": "geodox/ps5-wh-widgets", "category": "Utilities", "label": "WH"},
   {"repo": "EchoStretch/kstuff-ng", "category": "Core", "label": "KS"},
   {"repo": "seregonwar/PBS-Payload", "category": "Streaming", "asset": "-ps5\\.elf$",

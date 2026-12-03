@@ -4,7 +4,7 @@ on:
     - cron: "0 */3 * * *"
   workflow_dispatch:
   push:
-    paths: [sources.json, build.py]
+    paths: [sources.json, build.py, icons/**]
 
 permissions:
   contents: write

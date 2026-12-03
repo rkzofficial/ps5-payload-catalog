@@ -3,6 +3,7 @@ import hashlib
 import html
 import io
 import json
+import mimetypes
 import os
 import re
 import sys
@@ -27,8 +28,12 @@ def data_uri(mime, data):
 
 
 def icon(url):
-    with urllib.request.urlopen(url, timeout=30) as r:
-        data, mime = r.read(), r.headers.get_content_type()
+    if url.startswith(("http://", "https://")):
+        with urllib.request.urlopen(url, timeout=30) as r:
+            data, mime = r.read(), r.headers.get_content_type()
+    else:
+        with open(url, "rb") as f:
+            data, mime = f.read(), mimetypes.guess_type(url)[0]
     if mime == "image/svg+xml":
         candidates = [data_uri(mime, data)]
     else:
