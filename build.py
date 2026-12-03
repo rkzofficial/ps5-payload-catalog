@@ -65,10 +65,20 @@ def badge(label, seed):
     return data_uri("image/svg+xml", svg.encode())
 
 
+def readme_url(repo):
+    try:
+        return gh(f"/repos/{repo}/readme")["download_url"]
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return None
+        raise
+
+
 def entries(src):
     repo = src["repo"]
     pattern = re.compile(src.get("asset", r"\.elf$"))
     meta = gh(f"/repos/{repo}")
+    readme = readme_url(repo)
     # /releases/latest skips pre-releases, and many PS5 payloads only ship pre-releases;
     # the list endpoint isn't reliably date-ordered, so sort explicitly
     releases = [r for r in gh(f"/repos/{repo}/releases?per_page=30") if not r["draft"]]
@@ -93,7 +103,7 @@ def entries(src):
                 "category": src.get("category", "Uncategorized"),
                 "checksum": (a.get("digest") or "").removeprefix("sha256:"),
                 "author": meta["owner"]["login"],
-                "details_url": f"https://raw.githubusercontent.com/{repo}/{meta['default_branch']}/README.md",
+                **({"details_url": readme} if readme else {}),
                 "source": meta["html_url"],
                 "icon_key": src["repo"].lower(),
             }

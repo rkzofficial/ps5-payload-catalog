@@ -1,7 +1,8 @@
 [
   {"repo": "geodox/ps5-discord-ng", "category": "Social", "icon": "icons/discord.svg"},
   {"repo": "geodox/ps5-wh-widgets", "category": "Utilities", "label": "WH"},
-  {"repo": "EchoStretch/kstuff-ng", "category": "Core", "label": "KS"},
+  {"repo": "EchoStretch/kstuff-ng", "category": "Core", "label": "KS",
+   "description": "Kernel patches that let a jailbroken PS5 run fake-signed apps and games (FSELF/FPKG)."},
   {"repo": "seregonwar/PBS-Payload", "category": "Streaming", "asset": "-ps5\\.elf$",
    "icon": "https://raw.githubusercontent.com/seregonwar/PBS-Payload/HEAD/payload/web/logo.png"},
   {"repo": "gangouskhan/gk-lzp-lsfg", "category": "Frame Generation", "label": "LSFG"},
