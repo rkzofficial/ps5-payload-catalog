@@ -91,7 +91,9 @@ def entries(src):
             continue
         for a in assets:
             stem = a["name"].rsplit(".", 1)[0]
-            name = src.get("name") or (meta["name"] if len(assets) == 1 else f"{meta['name']} {stem}")
+            base = meta["name"]
+            variant = stem[len(base):].strip("-_ ") if stem.lower().startswith(base.lower()) else stem
+            name = src.get("name") or (base if len(assets) == 1 or not variant else f"{base} {variant}")
             yield {
                 "id": re.sub(r"[^a-z0-9._-]", "-", (src.get("id") or name).lower()),
                 "name": name,

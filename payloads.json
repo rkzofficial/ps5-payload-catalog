@@ -48,8 +48,8 @@
       "icon_key": "seregonwar/pbs-payload"
     },
     {
-      "id": "gk-lzp-lsfg-gk-lzp-lsfg-60hz",
-      "name": "gk-lzp-lsfg gk-lzp-lsfg-60hz",
+      "id": "gk-lzp-lsfg-60hz",
+      "name": "gk-lzp-lsfg 60hz",
       "filename": "gk-lzp-lsfg-60hz.elf",
       "url": "https://github.com/gangouskhan/gk-lzp-lsfg/releases/download/v0.9/gk-lzp-lsfg-60hz.elf",
       "description": "GTA VI 2\u00d7 LSFG for jailbroken base PS5: 40\u201350% dynamic render scale, 40 FPS target, 4K/120 Hz VRR, SDR/10-bit; private Lossless.dll pack.",
@@ -63,8 +63,8 @@
       "icon_key": "gangouskhan/gk-lzp-lsfg"
     },
     {
-      "id": "gk-lzp-lsfg-gk-lzp-lsfg",
-      "name": "gk-lzp-lsfg gk-lzp-lsfg",
+      "id": "gk-lzp-lsfg",
+      "name": "gk-lzp-lsfg",
       "filename": "gk-lzp-lsfg.elf",
       "url": "https://github.com/gangouskhan/gk-lzp-lsfg/releases/download/v0.9/gk-lzp-lsfg.elf",
       "description": "GTA VI 2\u00d7 LSFG for jailbroken base PS5: 40\u201350% dynamic render scale, 40 FPS target, 4K/120 Hz VRR, SDR/10-bit; private Lossless.dll pack.",
