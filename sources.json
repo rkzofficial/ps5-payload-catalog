@@ -1,4 +1,9 @@
 [
   {"repo": "geodox/ps5-discord-ng", "category": "Social"},
-  {"repo": "geodox/ps5-wh-widgets", "category": "Utilities"}
+  {"repo": "geodox/ps5-wh-widgets", "category": "Utilities"},
+  {"repo": "EchoStretch/kstuff-ng", "category": "Core"},
+  {"repo": "seregonwar/PBS-Payload", "category": "Streaming", "asset": "-ps5\\.elf$"},
+  {"repo": "gangouskhan/gk-lzp-lsfg", "category": "Frame Generation"},
+  {"repo": "Lilpez/LPZ-Framegen", "category": "Frame Generation"},
+  {"repo": "Swordpdf/ps5-mvfg", "category": "Frame Generation"}
 ]
