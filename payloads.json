@@ -108,6 +108,21 @@
       "icon_key": "mastersword64/gta6-fm"
     },
     {
+      "id": "vi-patch",
+      "name": "VI-Patch",
+      "filename": "vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.1/vi-patch.elf",
+      "description": "Patches for GTA VI (PPSA38500): FPS unlock, 60/40 FPS modes, 1080p/720p rendering and more.",
+      "version": "v1.9.1",
+      "last_update": "2026-12-02",
+      "category": "Game Mods",
+      "checksum": "38334bccd19fa12fe86b430b41873c0c635ec558c51f3ff53f03a487fa48eb2b",
+      "author": "ZiZc3",
+      "details_url": "https://raw.githubusercontent.com/ZiZc3/VI-Patch/main/README.md",
+      "source": "https://github.com/ZiZc3/VI-Patch",
+      "icon_key": "zizc3/vi-patch"
+    },
+    {
       "id": "ps5-mvfg",
       "name": "ps5-mvfg",
       "filename": "auto-baseps5.elf",

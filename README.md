@@ -24,6 +24,7 @@ Icons are cached on the console for about a week. Use **Settings → Repository 
 | [gk-lzp-lsfg](https://github.com/gangouskhan/gk-lzp-lsfg) | `v0.9` | Frame Generation | GTA VI 2× LSFG for jailbroken base PS5: 40–50% dynamic render scale, 40 FPS target, 4K/120 Hz VRR, SDR/10-bit; private Lossless.dll pack. |
 | [LPZ-Framegen](https://github.com/Lilpez/LPZ-Framegen) | `v1.3.1` | Frame Generation | Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard |
 | [GTA6-FM](https://github.com/mastersword64/GTA6-FM) | `v2.1` | Game Mods | Custom internet radio & local music player for GTA VI on jailbroken PS5. Injects a Custom station into the game's radio wheel. |
+| [VI-Patch](https://github.com/ZiZc3/VI-Patch) | `v1.9.1` | Game Mods | Patches for GTA VI (PPSA38500): FPS unlock, 60/40 FPS modes, 1080p/720p rendering and more. |
 | [ps5-mvfg](https://github.com/Swordpdf/ps5-mvfg) | `v0.8` | Frame Generation | Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research) |
 <!-- payloads:end -->
 
