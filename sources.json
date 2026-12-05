@@ -8,5 +8,5 @@
   {"repo": "mastersword64/GTA6-FM", "category": "Game Mods", "label": "FM"},
   {"repo": "ZiZc3/VI-Patch", "category": "Game Mods", "label": "VI",
    "description": "Patches for GTA VI (PPSA38500): FPS unlock, 60/40 FPS modes, 1080p/720p rendering and more."},
-  {"repo": "Swordpdf/ps5-mvfg", "category": "Frame Generation", "label": "MVFG", "asset": "^auto-mvfg\\.elf$"}
+  {"repo": "Swordpdf/ps5-mvfg", "category": "Frame Generation", "label": "MVFG", "asset": "^auto-mvfg120\\.elf$"}
 ]
