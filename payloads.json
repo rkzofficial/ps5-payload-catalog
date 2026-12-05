@@ -6,12 +6,12 @@
       "id": "ps5-discord-ng",
       "name": "ps5-discord-ng",
       "filename": "ps5-discord-ng.elf",
-      "url": "https://github.com/geodox/ps5-discord-ng/releases/download/26.12.4b-beta/ps5-discord-ng.elf",
+      "url": "https://github.com/geodox/ps5-discord-ng/releases/download/26.12.4c-beta/ps5-discord-ng.elf",
       "description": "Native Discord enabler for Jailbroken PS5s",
-      "version": "26.12.4b-beta",
-      "last_update": "2026-12-04",
+      "version": "26.12.4c-beta",
+      "last_update": "2026-12-05",
       "category": "Social",
-      "checksum": "f0476e952def8e2a6ebbedd524a8ccd12fe6a66e39024d1cd1d7963246b8554b",
+      "checksum": "d5e599bf8f0c5863fea3274b23055f11ef04c533843045c09351a51b24156e56",
       "author": "geodox",
       "details_url": "https://raw.githubusercontent.com/geodox/ps5-discord-ng/main/README.md",
       "source": "https://github.com/geodox/ps5-discord-ng",
@@ -136,21 +136,6 @@
       "details_url": "https://raw.githubusercontent.com/ZiZc3/VI-Patch/main/README.md",
       "source": "https://github.com/ZiZc3/VI-Patch",
       "icon_key": "zizc3/vi-patch"
-    },
-    {
-      "id": "ps5-mvfg",
-      "name": "ps5-mvfg",
-      "filename": "auto-baseps5.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/auto-baseps5.elf",
-      "description": "Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 \u2192 60 and 40 \u2192 120 fps, with an in-game menu",
-      "version": "v0.8",
-      "last_update": "2026-12-02",
-      "category": "Frame Generation",
-      "checksum": "31599d196855e5ce5c8e1bf7ca1edb0b0296d5866d39f899d6e909d1985339d4",
-      "author": "Swordpdf",
-      "details_url": "https://raw.githubusercontent.com/Swordpdf/ps5-mvfg/main/README.md",
-      "source": "https://github.com/Swordpdf/ps5-mvfg",
-      "icon_key": "swordpdf/ps5-mvfg"
     }
   ]
 }
