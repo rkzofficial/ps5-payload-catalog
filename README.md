@@ -17,7 +17,7 @@ Icons are cached on the console for about a week. Use **Settings → Repository 
 <!-- payloads:start -->
 | Payload | Version | Category | Description |
 | :--- | :--- | :--- | :--- |
-| [ps5-discord-ng](https://github.com/geodox/ps5-discord-ng) | `26.12.8c-beta` | Social | Native Discord enabler for Jailbroken PS5s |
+| [ps5-discord-ng](https://github.com/geodox/ps5-discord-ng) | `26.12.10a-beta` | Social | Native Discord enabler for Jailbroken PS5s |
 | [ps5-wh-widgets](https://github.com/geodox/ps5-wh-widgets) | `26.12.8beta` | Utilities | Custom Welcome Hub Widget support for PS5 |
 | [PBS-Payload](https://github.com/seregonwar/PBS-Payload) | `v0.4.0-beta.11` | Streaming | Playstation Broadcast Stream payload and browser viewer |
 | [gk-lzp-lsfg 60hz](https://github.com/gangouskhan/gk-lzp-lsfg) | `v0.9` | Frame Generation | GTA VI 2× LSFG for jailbroken base PS5: 40–50% dynamic render scale, 40 FPS target, 4K/120 Hz VRR, SDR/10-bit; private Lossless.dll pack. |
