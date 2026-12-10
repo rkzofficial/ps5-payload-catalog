@@ -1,12 +1,52 @@
 [
-  {"repo": "geodox/ps5-discord-ng", "category": "Social", "icon": "icons/discord.svg"},
-  {"repo": "geodox/ps5-wh-widgets", "category": "Utilities", "label": "WH"},
-  {"repo": "seregonwar/PBS-Payload", "category": "Streaming", "asset": "-ps5\\.elf$",
-   "icon": "https://raw.githubusercontent.com/seregonwar/PBS-Payload/HEAD/payload/web/logo.png"},
-  {"repo": "gangouskhan/gk-lzp-lsfg", "category": "Frame Generation", "label": "LSFG"},
-  {"repo": "Lilpez/LPZ-Framegen", "category": "Frame Generation", "label": "LPZ"},
-  {"repo": "mastersword64/GTA6-FM", "category": "Game Mods", "label": "FM"},
-  {"repo": "ZiZc3/VI-Patch", "category": "Game Mods", "label": "VI",
-   "description": "Patches for GTA VI (PPSA38500): FPS unlock, 60/40 FPS modes, 1080p/720p rendering and more."},
-  {"repo": "Swordpdf/ps5-mvfg", "category": "Frame Generation", "label": "MVFG", "asset": "^auto-mvfg120\\.elf$"}
+  {
+    "repo": "geodox/ps5-discord-ng",
+    "category": "Social",
+    "icon": "icons/discord.svg"
+  },
+  {
+    "repo": "geodox/ps5-wh-widgets",
+    "category": "Utilities",
+    "label": "WH"
+  },
+  {
+    "repo": "seregonwar/PBS-Payload",
+    "category": "Streaming",
+    "asset": "-ps5\\.elf$",
+    "icon": "https://raw.githubusercontent.com/seregonwar/PBS-Payload/HEAD/payload/web/logo.png"
+  },
+  {
+    "repo": "gangouskhan/gk-lzp-lsfg",
+    "category": "Frame Generation",
+    "label": "LSFG"
+  },
+  {
+    "repo": "Lilpez/LPZ-Framegen",
+    "category": "Frame Generation",
+    "label": "LPZ"
+  },
+  {
+    "repo": "mastersword64/GTA6-FM",
+    "category": "Game Mods",
+    "label": "FM"
+  },
+  {
+    "repo": "ZiZc3/VI-Patch",
+    "category": "Game Mods",
+    "label": "VI",
+    "description": "Patches for GTA VI (PPSA38500): FPS unlock, 60/40 FPS modes, 1080p/720p rendering and more."
+  },
+  {
+    "repo": "Swordpdf/ps5-mvfg",
+    "category": "Frame Generation",
+    "label": "MVFG",
+    "asset": "^auto-mvfg120\\.elf$"
+  },
+  {
+    "repo": "ItsJokerZz/nexHEN",
+    "category": "Homebrew",
+    "label": "nexH",
+    "asset": "^nexHEN-PS5\\.elf$",
+    "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects."
+  }
 ]
