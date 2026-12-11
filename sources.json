@@ -48,5 +48,11 @@
     "label": "nexH",
     "asset": "^nexHEN-PS5\\.elf$",
     "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects."
+  },
+  {
+    "repo": "ZackBeal/radio305-ps5",
+    "category": "Game Mods",
+    "label": "R305",
+    "asset": "^radio305\\.elf$"
   }
 ]
