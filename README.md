@@ -17,13 +17,13 @@ Icons are cached on the console for about a week. Use **Settings → Repository 
 <!-- payloads:start -->
 | Payload | Version | Category | Description |
 | :--- | :--- | :--- | :--- |
-| [ps5-discord-ng](https://github.com/geodox/ps5-discord-ng) | `1.0.1` | Social | Native Discord enabler for Jailbroken PS5s |
-| [ps5-wh-widgets](https://github.com/geodox/ps5-wh-widgets) | `26.12.8beta` | Utilities | Custom Welcome Hub Widget support for PS5 |
+| [ps5-discord-ng](https://github.com/geodox/ps5-discord-ng) | `1.0.2` | Social | Native Discord enabler for Jailbroken PS5s |
+| [ps5-wh-widgets](https://github.com/geodox/ps5-wh-widgets) | `26.12.15beta` | Utilities | Custom Welcome Hub Widget support for PS5 |
 | [PBS-Payload](https://github.com/seregonwar/PBS-Payload) | `v0.4.0-beta.11` | Streaming | Playstation Broadcast Stream payload and browser viewer |
 | [gk-lzp-lsfg 60hz](https://github.com/gangouskhan/gk-lzp-lsfg) | `v0.9` | Frame Generation | GTA VI 2× LSFG for jailbroken base PS5: 40–50% dynamic render scale, 40 FPS target, 4K/120 Hz VRR, SDR/10-bit; private Lossless.dll pack. |
 | [gk-lzp-lsfg fidelity](https://github.com/gangouskhan/gk-lzp-lsfg) | `v0.9` | Frame Generation | GTA VI 2× LSFG for jailbroken base PS5: 40–50% dynamic render scale, 40 FPS target, 4K/120 Hz VRR, SDR/10-bit; private Lossless.dll pack. |
 | [gk-lzp-lsfg](https://github.com/gangouskhan/gk-lzp-lsfg) | `v0.9` | Frame Generation | GTA VI 2× LSFG for jailbroken base PS5: 40–50% dynamic render scale, 40 FPS target, 4K/120 Hz VRR, SDR/10-bit; private Lossless.dll pack. |
-| [LPZ-Framegen](https://github.com/Lilpez/LPZ-Framegen) | `v1.3.6` | Frame Generation | Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling! |
+| [LPZ-Framegen](https://github.com/Lilpez/LPZ-Framegen) | `v2.0` | Frame Generation | Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling! |
 | [GTA6-FM gta6fm](https://github.com/mastersword64/GTA6-FM) | `v3.0` | Game Mods | Custom internet radio & local music player for GTA VI on jailbroken PS5. Injects a Custom station into the game's radio wheel. |
 | [GTA6-FM ps5-fg-custom](https://github.com/mastersword64/GTA6-FM) | `v3.0` | Game Mods | Custom internet radio & local music player for GTA VI on jailbroken PS5. Injects a Custom station into the game's radio wheel. |
 | [GTA6-FM ps5fm-autopause-fix](https://github.com/mastersword64/GTA6-FM) | `v3.0` | Game Mods | Custom internet radio & local music player for GTA VI on jailbroken PS5. Injects a Custom station into the game's radio wheel. |
@@ -31,7 +31,7 @@ Icons are cached on the console for about a week. Use **Settings → Repository 
 | [VI-Patch](https://github.com/ZiZc3/VI-Patch) | `v1.9.5` | Game Mods | Patches for GTA VI (PPSA38500): FPS unlock, 60/40 FPS modes, 1080p/720p rendering and more. |
 | [ps5-mvfg](https://github.com/Swordpdf/ps5-mvfg) | `v0.9` | Frame Generation | Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu |
 | [nexHEN](https://github.com/ItsJokerZz/nexHEN) | `v1.10` | Homebrew | A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects. |
-| [radio305-ps5](https://github.com/ZackBeal/radio305-ps5) | `v1.0.6-beta.7` | Game Mods | Custom radio for GTA VI on PS5. Play local music, USB folders or Spotify through the in-game radio wheel. |
+| [radio305-ps5](https://github.com/ZackBeal/radio305-ps5) | `v1.1.0-alpha.1` | Game Mods | Custom radio for GTA VI on PS5. Play local music, USB folders or Spotify through the in-game radio wheel. |
 <!-- payloads:end -->
 
 ## Adding a payload
