@@ -16,11 +16,6 @@
     "icon": "https://raw.githubusercontent.com/seregonwar/PBS-Payload/HEAD/payload/web/logo.png"
   },
   {
-    "repo": "gangouskhan/gk-lzp-lsfg",
-    "category": "Frame Generation",
-    "label": "LSFG"
-  },
-  {
     "repo": "Lilpez/LPZ-Framegen",
     "category": "Frame Generation",
     "label": "LPZ"
@@ -28,7 +23,8 @@
   {
     "repo": "mastersword64/GTA6-FM",
     "category": "Game Mods",
-    "label": "FM"
+    "label": "FM",
+    "asset": "^(gta6fm|ps5-fg-custom)\\.elf$"
   },
   {
     "repo": "ZiZc3/VI-Patch",
@@ -37,17 +33,23 @@
     "description": "Patches for GTA VI (PPSA38500): FPS unlock, 60/40 FPS modes, 1080p/720p rendering and more."
   },
   {
-    "repo": "Swordpdf/ps5-mvfg",
+    "repo": "Swordpdf/ps5-fgng",
     "category": "Frame Generation",
-    "label": "MVFG",
-    "asset": "^auto-mvfg120\\.elf$"
+    "label": "FGNG",
+    "asset": "^ps5-fg-ng-[\\d.]+\\.elf$"
+  },
+  {
+    "repo": "Swordpdf/ps5-fgng",
+    "category": "Frame Generation",
+    "label": "FGNG",
+    "name": "ps5-fgng LSFG4",
+    "asset": "^ps5-fg-ng-[\\d.]+-lsfg4\\.elf$"
   },
   {
     "repo": "ItsJokerZz/nexHEN",
     "category": "Homebrew",
     "label": "nexH",
-    "asset": "^nexHEN-PS5\\.elf$",
-    "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects."
+    "asset": "^nexHEN-PS5\\.elf$"
   },
   {
     "repo": "ZackBeal/radio305-ps5",
