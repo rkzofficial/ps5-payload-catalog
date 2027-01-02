@@ -56,5 +56,14 @@
     "category": "Game Mods",
     "label": "R305",
     "asset": "^radio305\\.elf$"
+  },
+  {
+    "repo": "chongchonghaoman/psstats",
+    "category": "Utilities",
+    "name": "PSStats Connect",
+    "description": "Track new PS5 sessions offline and sync playtime and trophy progress to a phone. Online sync requires a PSStats account.",
+    "label": "STAT",
+    "asset": "^psstats-connect\\.elf$",
+    "prerelease": false
   }
 ]
