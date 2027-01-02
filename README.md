@@ -26,7 +26,7 @@ Icons are cached on the console for about a week. Use **Settings → Repository 
 | [VI-Patch](https://github.com/ZiZc3/VI-Patch) | `v1.9.5` | Game Mods | Patches for GTA VI (PPSA38500): FPS unlock, 60/40 FPS modes, 1080p/720p rendering and more. |
 | [ps5-fgng](https://github.com/Swordpdf/ps5-fgng) | `v1.0.1` | Frame Generation | FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game's own menu or your phone. |
 | [ps5-fgng LSFG4](https://github.com/Swordpdf/ps5-fgng) | `v1.0.1` | Frame Generation | FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game's own menu or your phone. |
-| [nexHEN](https://github.com/ItsJokerZz/nexHEN) | `v1.50` | Homebrew | A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects. |
+| [nexHEN](https://github.com/ItsJokerZz/nexHEN) | `v2.00` | Homebrew | A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects. |
 | [radio305-ps5](https://github.com/ZackBeal/radio305-ps5) | `v1.1.1-alpha.2` | Game Mods | Custom radio for GTA VI on PS5. Play local music, USB folders or Spotify through the in-game radio wheel. |
 <!-- payloads:end -->
 
